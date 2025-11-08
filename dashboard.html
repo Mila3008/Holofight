@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - HoloFight</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🥋 HoloFight</h1>
+    <button class="logout-btn" onclick="logout()">Sair</button>
+  </header>
+
+  <section class="dashboard">
+    <h2>Bem-vindo, <span id="username"></span>!</h2>
+    <p>Estilo: <span id="styleDisplay"></span></p>
+
+    <div class="progress">
+      <h3>Progresso de Treino</h3>
+      <div class="bar"><div class="fill"></div></div>
+    </div>
+
+    <button class="btn" onclick="startVR()">Entrar em modo VR</button>
+  </section>
+
+  <footer>
+    <p>Sensei Holográfico © 2025 - IA que te acompanha 24h</p>
+  </footer>
+</body>
+</html>

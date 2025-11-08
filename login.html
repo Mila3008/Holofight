@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - HoloFight</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Bem-vindo ao HoloFight</h2>
+    <input type="text" id="name" placeholder="Nome completo">
+    <input type="email" id="email" placeholder="E-mail">
+    <input type="password" id="password" placeholder="Senha">
+    <select id="style">
+      <option value="">Selecione seu estilo de luta</option>
+      <option value="Karatê">Karatê</option>
+      <option value="Boxe">Boxe</option>
+      <option value="Jiu-Jitsu">Jiu-Jitsu</option>
+      <option value="Muay Thai">Muay Thai</option>
+    </select>
+    <button onclick="registerUser()">Cadastrar</button>
+    <p class="small">Já tem conta? <a href="#" onclick="loginUser()">Entrar</a></p>
+  </div>
+</body>
+</html>
